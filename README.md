@@ -4,6 +4,9 @@
 A Django web application built for the Human-Computer Interaction
 (Interaksi Manusia dan Komputer) course at Cyber University.
 
+
+![Django blog preview — blog, roster, tests](docs/preview.svg)
+
 ## Features
 
 - `blog` app with a student roster page (`/siswa/`) rendered from a Django template
